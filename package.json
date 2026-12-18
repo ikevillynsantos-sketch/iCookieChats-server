@@ -1,0 +1,1 @@
+{"description":"Servidor do iCookieChats: contas, conversas, posts, stories e notificações.","engines":{"node":">=18"},"main":"server.js","name":"icookiechats-server","scripts":{"start":"node server.js"},"version":"2.0.0"}
